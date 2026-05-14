@@ -1,0 +1,32 @@
+{
+  "name": "genealogy-dbms",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm:server\" \"npm:client\"",
+    "client": "vite --host 0.0.0.0",
+    "server": "node server/index.js",
+    "start": "node server/index.js",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "seed": "node scripts/seed-postgres.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-vue": "^5.2.4",
+    "bcryptjs": "^2.4.3",
+    "concurrently": "^9.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^4.19.2",
+    "lucide-vue-next": "^0.468.0",
+    "pg": "^8.13.1",
+    "vite": "^5.4.11",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.5.0",
+    "postcss": "^8.5.14",
+    "tailwindcss": "^3.4.19"
+  }
+}
