@@ -13,11 +13,10 @@
 [server] Genealogy DBMS API: http://localhost:3000
 [server] Data mode: PostgreSQL
 [client] 
-[client]   [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m980[22m[2m[0m ms[22m
+[client]   [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m821[22m[2m[0m ms[22m
 [client] 
 [client]   [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
 [client]   [32m➜[39m  [1mNetwork[22m: [36mhttp://198.18.0.1:[1m5173[22m/[39m
 [client]   [32m➜[39m  [1mNetwork[22m: [36mhttp://172.20.48.1:[1m5173[22m/[39m
-[client]   [32m➜[39m  [1mNetwork[22m: [36mhttp://10.128.143.117:[1m5173[22m/[39m
-[client] [2m11:44:15[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/FamilyGraph.vue, /src/styles.css[22m
-[client] [2m11:47:47[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.vue, /src/styles.css[22m
+[client]   [32m➜[39m  [1mNetwork[22m: [36mhttp://10.133.130.162:[1m5173[22m/[39m
+[server] npm run server exited with code 4294967295

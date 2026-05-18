@@ -29,7 +29,7 @@ export async function testConnection() {
 }
 
 export async function query(text, params = []) {
-  if (!pool) throw new Error('PostgreSQL 未配置');
+  if (!pool) throw new Error('PostgreSQL 未配置。');
   const result = await pool.query(text, params);
   return result.rows;
 }
